@@ -1,0 +1,1 @@
+This is my alternative take on the Odin Recipes project from the foundation course (https://www.theodinproject.com/lessons/foundations-recipes). Instead of recipes, which I have done over 2 years ago, I have made a list of video games.
